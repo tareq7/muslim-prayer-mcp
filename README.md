@@ -6,6 +6,8 @@
 
 <h1 align="center">Muslim Prayer Reminder MCP</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tareq7-muslim-prayer-mcp-7083b9b8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tareq7-muslim-prayer-mcp-7083b9b8)
+
 <p align="center">
   <strong>Prayer times and reminders inside your AI workflow.</strong><br />
   Get local prayer times, see what's next, and configure reminders in ChatGPT, Claude, Cursor, and other MCP clients.
