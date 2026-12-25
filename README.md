@@ -6,8 +6,6 @@
 
 <h1 align="center">Muslim Prayer Reminder MCP</h1>
 
-[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tareq7-muslim-prayer-mcp-7083b9b8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tareq7-muslim-prayer-mcp-7083b9b8)
-
 <p align="center">
   <strong>Prayer times and reminders inside your AI workflow.</strong><br />
   Get local prayer times, see what's next, and configure reminders in ChatGPT, Claude, Cursor, and other MCP clients.
@@ -32,6 +30,7 @@
   <a href="https://github.com/tareq7/muslim-prayer-mcp/actions"><img src="https://img.shields.io/badge/Tests-172%20Passing-brightgreen" alt="Tests"></a>
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security-Enforced-success" alt="Security Policy"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-tareq7-muslim-prayer-mcp-7083b9b8"><img src="https://mcp-index.tensorblock.co/v1/servers/github-tareq7-muslim-prayer-mcp-7083b9b8/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 <p align="center">
